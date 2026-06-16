@@ -176,4 +176,5 @@ This project is for academic and research purposes.
 ## Authors
 
 - Azim Eham
-- Under supervision of Rashed Sir
+- Under supervision of Dr. Quazi Muhammad Rashed-Nizam
+
